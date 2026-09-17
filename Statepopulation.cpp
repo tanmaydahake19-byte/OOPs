@@ -9,7 +9,7 @@ int main()
 
     population["Maharashtra"]=120020200;
     population["Goa"]=123737737;
-    population["Tamilnanu"]=38474938389;
+    population["Tamilnadu"]=38474938389;
     population["Uttarpradesh"]=3736743882;
     population["Jammu"]=1389378937;
     population["Karnataka"]=14728982782;
